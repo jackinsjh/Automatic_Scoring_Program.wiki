@@ -4,7 +4,7 @@ An automatic scoring project has been launched to help professors, teachers, par
 # Brief Description of Project: Overall flow
 ![](https://user-images.githubusercontent.com/44600155/85230779-6ccb1d00-b42d-11ea-96e6-1ee972ef708f.png)
 
-## Details of Overall Flow
+### Details of Overall Flow
 ![](https://user-images.githubusercontent.com/44600155/85230814-bc114d80-b42d-11ea-96cf-87d2b9ad4ba3.png)
 First of all, there is the same test paper that many students took.
 And then there's the answer sheet, and there's the metadata that's processed the answer sheet.
