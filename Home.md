@@ -10,14 +10,7 @@ And then there's the answer sheet, and there's the metadata that's processed the
 If you combine this with the algorithm, all the students' scores will come out.
 
 # Brief Description of Project: Technologies
-### - python
-![](https://user-images.githubusercontent.com/44600155/85230618-5a041880-b42c-11ea-941f-28d3bf8b4362.jpg)
-### - openCV
-![](https://user-images.githubusercontent.com/44600155/85230610-4b1d6600-b42c-11ea-812f-449c3e448b5e.png)
-### - Tesseract OCR
-![](https://user-images.githubusercontent.com/44600155/85230637-7607ba00-b42c-11ea-946d-55caa5209311.png)
-### - pyqt5
-![](https://user-images.githubusercontent.com/44600155/85230629-6be5bb80-b42c-11ea-9964-21c5ea8f0201.png)
+![](https://user-images.githubusercontent.com/44600155/85230741-37beca80-b42d-11ea-8ea1-607a8027bb3a.png)
 
 # Brief Description of Project: How to process picture
 1. Enter the number of questions
