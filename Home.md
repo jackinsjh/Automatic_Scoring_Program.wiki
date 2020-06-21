@@ -50,11 +50,7 @@ If you combine this with the algorithm, all the students' scores will come out.
 4. Result of text file
 
 # Program Architecture
-questionNumInput (Get number of programs)
-blankPaperInput (Input blank test paper and wrap it)
-ProblemSetting (Input metadata of each problem)
-ASP (Get test papers, evaluate)
+![](https://user-images.githubusercontent.com/44600155/85230682-c7b04480-b42c-11ea-827c-6d5ec0a36e41.png)
 
 # Documentation
-Sphinx -> pdocs
-“Worth checking out if Sphinx is too complicated”
+![](https://user-images.githubusercontent.com/44600155/85230714-fa5a3d00-b42c-11ea-8fd4-2d05120cb618.png)
