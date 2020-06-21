@@ -36,13 +36,11 @@ If you combine this with the algorithm, all the students' scores will come out.
 4. GaussianBlur
 5. Compare marked/unmarked papaers (SSIM index comparison)
 6. Normalize difference image by threshold
-</hr>
 
 # Used Techniques: QtDesigner
 1. Generate the '.ui' extension file
 2. Convert to '.py' extension file
 3. Merge the '.py' extension file (front-end) with back-end file.
-<hr/>
 
 # Used Techniques: pytesseract
 1. Resize
