@@ -2,8 +2,7 @@
 An automatic scoring project has been launched to help professors, teachers, part-timers and assistant teachers.
 
 # Brief Description of Project: Overall flow
-When you take a photo of the test paper and enter the test information,
-we will inform you of the result of scoring!
+![](https://user-images.githubusercontent.com/44600155/85230779-6ccb1d00-b42d-11ea-96e6-1ee972ef708f.png)
 
 First of all, there is the same test paper that many students took.
 And then there's the answer sheet, and there's the metadata that's processed the answer sheet.
