@@ -13,8 +13,11 @@ If you combine this with the algorithm, all the students' scores will come out.
 ### - python
 ![](https://user-images.githubusercontent.com/44600155/85230486-7c496680-b42b-11ea-8053-a4d8b67ab3a7.jpg)
 ### - openCV
+![](https://user-images.githubusercontent.com/44600155/85230523-ca5e6a00-b42b-11ea-9a47-a36c783a7248.png)
 ### - Tesseract OCR
+![](https://user-images.githubusercontent.com/44600155/85230515-b7e43080-b42b-11ea-9dc7-f64ecaabd019.png)
 ### - pyqt5
+![](https://user-images.githubusercontent.com/44600155/85230506-a3a03380-b42b-11ea-9728-ccf87318a79a.png)
 
 # Brief Description of Project: How to process picture
 1. Enter the number of questions
