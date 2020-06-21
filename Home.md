@@ -11,6 +11,7 @@ If you combine this with the algorithm, all the students' scores will come out.
 
 # Brief Description of Project: Technologies
 ### - python
+![](https://user-images.githubusercontent.com/44600155/85230486-7c496680-b42b-11ea-8053-a4d8b67ab3a7.jpg)
 ### - openCV
 ### - Tesseract OCR
 ### - pyqt5
