@@ -2,7 +2,7 @@
 An automatic scoring project has been launched to help professors, teachers, part-timers and assistant teachers.
 <hr/>
 
-# Brief Description of Project: Overall flow
+# Brief Description of Project: **Overall flow**
 ![](https://user-images.githubusercontent.com/44600155/85230779-6ccb1d00-b42d-11ea-96e6-1ee972ef708f.png)
 
 ### Details of Overall Flow
@@ -12,11 +12,11 @@ And then there's the answer sheet, and there's the metadata that's processed the
 If you combine this with the algorithm, all the students' scores will come out.
 <hr/>
 
-# Brief Description of Project: Technologies
+# Brief Description of Project: **Technologies**
 ![](https://user-images.githubusercontent.com/44600155/85230741-37beca80-b42d-11ea-8ea1-607a8027bb3a.png)
 <hr/>
 
-# Brief Description of Project: How to process picture
+# Brief Description of Project: **How to process picture**
 1. Enter the number of questions
 2. Input unmarked test paper
 3. Designate 4 edges of the paper by clicking it
@@ -28,7 +28,7 @@ If you combine this with the algorithm, all the students' scores will come out.
 9. Figure out the result
 <hr/>
 
-# Used Techniques: OpenCV
+# Used Techniques: **OpenCV**
 1. Resize
 2. Get clicked / Dragged coordinates
 3. Grayscale
@@ -36,12 +36,12 @@ If you combine this with the algorithm, all the students' scores will come out.
 5. Compare marked/unmarked papaers (SSIM index comparison)
 6. Normalize difference image by threshold
 
-# Used Techniques: QtDesigner
+# Used Techniques: **QtDesigner**
 1. Generate the '.ui' extension file
 2. Convert to '.py' extension file
 3. Merge the '.py' extension file (front-end) with back-end file.
 
-# Used Techniques: pytesseract
+# Used Techniques: **pytesseract**
 1. Resize
 2. Grayscale
 3. GaussianBlur (Smoothing)
