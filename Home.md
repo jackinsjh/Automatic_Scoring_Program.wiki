@@ -54,4 +54,5 @@ If you combine this with the algorithm, all the students' scores will come out.
 
 # Documentation
 ![](https://user-images.githubusercontent.com/44600155/85230714-fa5a3d00-b42c-11ea-8fd4-2d05120cb618.png)
+Go to see the details... https://github.com/jackinsjh/Automatic_Scoring_Program/wiki/Documentation
 <hr/>
