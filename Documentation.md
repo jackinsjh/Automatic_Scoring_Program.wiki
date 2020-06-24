@@ -9,6 +9,9 @@ If you want to see more details... [Click here!](https://www.sphinx-doc.org/en/m
 
 # Main Page of Program Documentation
 ![](https://user-images.githubusercontent.com/44600155/85565228-e94a3f80-b669-11ea-92e5-39b1471e19b3.jpg)
+You can see the **'Table of Contents'** on the main page.           
+It is divided by **five Python files**.
+
 <hr/>
 
 # How to see the 'Automatic Scoring Program' documentation
