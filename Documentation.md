@@ -7,7 +7,7 @@ It was originally created for the Python documentation, and it has excellent fac
 If you want to see more details... [Click here!](https://www.sphinx-doc.org/en/master/#, "sphinx link")
 <hr/>
 
-# How to see the 'Automatic Scoring Program' documentation site
+# How to see the 'Automatic Scoring Program' documentation
 1. Download the 'docs' file.
 2. Click **'Automatic_Scoring_Program/docs/build/html/index.html'** to open the html file.
 3. You can see the whole explanation of class, function and object.
