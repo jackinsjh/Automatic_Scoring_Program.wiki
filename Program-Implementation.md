@@ -1,4 +1,5 @@
-This page will explain **how the program works**.
+This page will explain **how the program works**.     
+Just follow the below explanations to implement program.    
 ![](https://user-images.githubusercontent.com/44600155/85230944-61c4bc80-b42e-11ea-9286-346f0f656a3c.png)
 ![](https://user-images.githubusercontent.com/44600155/85230946-638e8000-b42e-11ea-872d-3c5e08e05662.png)
 ![](https://user-images.githubusercontent.com/44600155/85230947-64271680-b42e-11ea-8d10-48665ef9a845.png)
