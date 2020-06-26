@@ -49,7 +49,7 @@ If you combine this with the algorithm, all the students' scores will come out.
 <hr/>
 
 # Program Architecture
-![](https://user-images.githubusercontent.com/44600155/85230682-c7b04480-b42c-11ea-827c-6d5ec0a36e41.png)
+![](https://user-images.githubusercontent.com/43871679/85834472-62fb3e00-b7ce-11ea-9985-66bb799b1178.PNG)
 <hr/>
 
 # Documentation
