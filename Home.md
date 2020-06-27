@@ -1,3 +1,11 @@
+# Developers
+* Shon Jae Ho  
+Gachon Univ.  
+sohnjaeho@naver.com
+* Park Seo Yun  
+Gachon Univ.
+<hr/>
+
 # Motivation
 An automatic scoring project has been launched to help professors, teachers, part-timers and assistant teachers.
 <hr/>
