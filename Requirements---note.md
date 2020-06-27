@@ -18,4 +18,6 @@ Installation Link: https://digi.bib.uni-mannheim.de/tesseract/tesseract-ocr-w64-
 * If you want to edit this program, it is recommended to install **'PyCharm'**.    
 Installation Link: https://www.jetbrains.com/ko-kr/pycharm/download/#section=windows
 
-
+# Note
+* If marking reflects light, it might not be recognized.
+* All 4 edges of the paper must be in the input image
