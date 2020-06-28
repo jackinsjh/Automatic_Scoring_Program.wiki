@@ -3,7 +3,8 @@
 Gachon Univ.  
 sohnjaeho@naver.com
 * Park Seo Yun  
-Gachon Univ.
+Gachon Univ.  
+sally9476@naver.com
 <hr/>
 
 # Motivation
